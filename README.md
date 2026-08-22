@@ -4,7 +4,101 @@
 >
 > ###### AI一人公司团队OPC--大模型中转站
 
+# 简介
 
+
+
+ **Flutter 跨平台原生**技术路线，从登录、行情、K 线、下单、结算到资产、充提，全部以原生页面重写。相比套壳方案，它带来三点确定性的差异：**启动更快、操作跟手、可正式上架应用商店**。
+
+**TradFi（外汇 / 商品 / 股票 / 指数）**。
+
+<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/01-首页.png" width="270">
+
+<sub>首页：资产总额、快捷入口宫格、热门币种走势卡片一屏直达。</sub>
+
+
+
+### 一、交易核心：全部原生
+
+- **行情与 K 线**：接入 **TradingView 专业图表**，多周期切换、指标齐全；行情价格实时推送，K 线顶部报价已做到秒级更新。
+
+<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/02-行情列表.png" width="270">&nbsp;<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/03-K线图表.png" width="270">
+
+<sub>左：行情列表支持自选 / 现货 / U 本位合约分区，价格与涨跌幅实时刷新（右上角"实时"指示灯常亮）。右：TradingView 专业图表，7 档周期、MA / 成交量 / MACD 指标齐备，可全屏、可加指标。</sub>
+
+- **秒合约**：下单 → 倒计时 → 自动结算，倒计时以服务端定盘时刻为唯一基准，所见即真实结算时点。
+
+<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/06-秒合约.png" width="270">
+
+<sub>秒合约：专业图表 + 多档周期与收益率（1 分钟 / 90 秒 / 3 分钟 / 6 分钟 / 20 分钟），看涨看跌一键下单。</sub>
+
+- **U 本位永续合约**：划转、开仓、持仓、平仓完整闭环，市价/限价、盘口十档、实时盈亏一屏可见。
+
+<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/05-U本位永续.png" width="270">
+
+<sub>U 本位永续：左侧实时盘口与多空力量比，右侧杠杆倍数、保证金、开仓手续费、双向强平价全部实时测算后再下单。</sub>
+
+- **币币现货 与 闪兑**：两种交易方式并行，适配不同习惯的用户。
+
+<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/04-币币现货.png" width="270">
+
+<sub>币币现货：盘口、市价/限价切换、可用与可买额度、手续费率一屏呈现，下方直接接当前委托与历史委托。</sub>
+
+- **TradFi（外汇 / 商品 / 股票 / 指数）**：在传统金融品类上提供与数字资产一致的交易体验，行情页优先呈现，品类 Tab 可由平台后台自由配置。
+
+<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/07-TradFi.png" width="270">&nbsp;<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/07b-TradFi品类.png" width="270">
+
+<sub>左：TradFi 品种页，今开 / 最高 / 最低 / 振幅 / 成交量、分时与日周 K、买卖价与点差齐全，并按品种真实交易时段显示开市状态（截图摄于周末，故显示"休市中"且下单按钮置灰——这正是交易时段风控生效的表现）。右：外汇 / 商品 / 股票 / 指数四大品类，品类与品种均由后台配置。</sub>
+
+### 二、资产与资金
+
+- 资产总览、**账户分布**（现货 / 合约 / 理财分账户一目了然）、划转、充值、提现、充提记录、资金流水，全部原生化。
+- 充值页按币种正确标识 TRC20 / ERC20 / BEP20 等网络，从源头避免充错链。
+- 资产页完整展示全部持仓币种，金额显示统一优化：去掉冗余小数位，同时保留小额资产精度。
+
+<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/08-资产总览.png" width="270">&nbsp;<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/09-充值选币种.png" width="270">&nbsp;<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/09b-充值USDT.png" width="270">
+
+<sub>左：资产总览——预估总资产、平台 / 理财 / 合约三个账户分布，下方按币种列出可用与占用。中：充值选币种，同为 USDT 也明确区分 TRC 与 ERC 网络。右：充值页把"充错链无法找回"的风险提示前置到操作之前。</sub>
+
+### 三、理财与增值
+
+- **理财（三分区）/ 质押 / DeFi / 助力贷 / 挖矿** 全部原生页面。
+- **申购（打新）**：项目列表、认购、订单与状态流转全流程原生。
+- **跟单 / 带单**：输入跟单码一键跟投，带单员发码带单，全流程系统托管。
+
+<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/11-理财三分区.png" width="270">
+
+<sub>理财：普通理财 / 会员专区 / 增值收益三个分区，产品卡片含日化收益、周期、单笔额度、限购次数与募集进度。</sub>
+
+### 四、账户与安全
+
+- **注册 / 登录 / 找回密码**：App 端具备完整的独立注册能力，无需再跳转网页。
+- **实名认证、邮箱认证、银行卡、条款协议、VIP 等级、在线客服**全部原生化。
+- 网络层启用 **HTTPS + HTTP/2**，接口响应更快；异常信息不外泄，登录态失效即时识别并安全跳转。
+
+<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/12-我的.png" width="270">
+
+<sub>"我的"：账户卡片（UID / 邀请码 / 等级 / 信用分）+ 账户安全（登录密码、资金密码、语言）+ 功能区（初级认证、实名认证、邮箱认证、服务条款、白皮书、帮助中心）。</sub>
+
+### 五、运营可配置
+
+平台后台即可控制 App 的呈现，无需发版：
+
+- **底部导航 Tab、首页服务宫格、"我的"菜单、资产页 Tab** 均由后台配置驱动；
+- 公告、帮助中心、下载中心、白皮书、推广中心内容后台可维护；
+- **邀请码深链归因**：用户通过推广链接安装 App 后，邀请关系自动带入，代理推广体系在 App 上完整延续。
+
+<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/10-服务中心.png" width="270">
+
+<sub>服务中心：质押挖矿、申购、助力贷、理财、下载中心、DeFi 挖矿、推广中心、秒合约、闪兑、U 本位、现货——这一整页的入口数量与排序，全部由后台配置决定，上下线功能无需重新发版。</sub>
+
+### 六、多语言
+
+内置 **7 种语言**：简体中文、繁体中文、英语、日语、韩语、越南语、泰语。语言列表由后台控制，可按运营区域开关。
+
+<img src="D:/Github/Blockchain-Exchange-After-Sales-Service/app-screenshots/13-多语言.png" width="270">
+
+## 
 
 #  更新日志 (Changelog)
 
